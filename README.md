@@ -575,7 +575,7 @@ I'm particularly interested in building and operating infrastructure that is:
 
 📧 **Email:** dangthanhlam1312@gmail.com
 
-🔗 **LinkedIn:** linkedin.com/in/tlamabe
+🔗 **LinkedIn:** linkedin.com/in/tlamabc
 
 ---
 
